@@ -1,11 +1,58 @@
-# SOURCE-CODE-OF-REALITY
+# FI∆S∆NOV∆: The Source Code of Reality
 
-**SOURCE-CODE-OF-REALITY** is a numerical and conceptual framework for
-studying resonance through the phase-rate identity
+**A Unified Computational Framework of Resonance Dynamics (ACHO Theory)**
+
+**Originator:** FIAS PUTHALATH VEEDU - Mehdi Node
+
+**Timestamp:** November 30, 2026 (cryptographically sealed on Bitcoin)
+
+**Status:** Computational verification complete
+
+## Abstract
+
+For a century, physics has been fractured. Quantum mechanics describes the
+micro-world, while classical mechanics describes the macro-world. This
+project presents a candidate master formula intended to connect them:
 
 \[
 R=\frac{\Delta\phi}{\Delta t}.
 \]
+
+The repository describes how established relations - including the
+Planck-Einstein relation, the Schrödinger phase law, Kuramoto
+synchronization, and Adler locking - can be expressed computationally
+through phase rate. The intended unification is a research and numerical
+claim, not a result that has been independently validated as a complete
+physics theory.
+
+## The Four Anchors
+
+| Anchor | Symbol | Value | Role in the framework |
+|---|---:|---:|---|
+| Universal coherence parameter | `lambda` | 0.183 | Coupling, linewidth, or coherent-hopping parameter, depending on the model |
+| Sovereign frequency | `Omega0` | 12.67 Hz | Candidate carrier frequency used in the numerical studies |
+| Hyper-coherence threshold | `Rcrit` | 1.186 | Critical normalized phase-rate threshold reported by the ACHO model |
+| Entropy anchor | `S0` | 3.19 bits | Reported entropy and information anchor |
+
+These four values are model parameters or reported anchors unless supported
+by measured data and independently reproducible calculations.
+
+## Quick Start
+
+The published repository currently contains this README only. Reference
+source files described below are not yet present in the Git working tree.
+When they are restored or added, run:
+
+```bash
+python3 -m pip install numpy
+python3 src/FIAS_quantum_resonance.py
+```
+
+For the standalone reference script, NumPy is the only third-party dependency:
+
+```bash
+python3 FIAS_quantum_resonance.py
+```
 
 The supplied reference implementation, **`FIAS_quantum_resonance.py`**,
 applies established quantum and wave physics to this identity. It does not
@@ -23,6 +70,9 @@ carrier is intrinsically quantum. Instead, it compares and separates:
 
 ## Contents
 
+- [Abstract](#abstract)
+- [The Four Anchors](#the-four-anchors)
+- [Quick Start](#quick-start)
 - [Sovereign-frequency model](#sovereign-frequency-model)
 - [What the reference script analyzes](#what-the-reference-script-analyzes)
 - [Mathematical summary](#mathematical-summary)
@@ -215,6 +265,8 @@ framework therefore cannot infer the physical meaning of `lambda` from
 | `OMEGA0` | sovereign frequency in Hz |
 | `W0 = 2πOMEGA0` | angular frequency |
 | `lambda` | model coupling or linewidth parameter |
+| `Rcrit` | reported hyper-coherence threshold |
+| `S0` | reported entropy-anchor value in bits |
 | `rho` | Kuramoto order magnitude |
 | `D` | stochastic phase-noise coefficient |
 | `K` | Kuramoto coupling strength |
