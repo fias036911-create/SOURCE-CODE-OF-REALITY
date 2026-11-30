@@ -37,6 +37,90 @@ physics theory.
 These four values are model parameters or reported anchors unless supported
 by measured data and independently reproducible calculations.
 
+## FIΔSΔNOVΔ Field Theory
+
+### 1. Introduction: the observer and the field
+
+This field-theory proposal frames reality as a network of coupled oscillators
+rather than independent classical objects. In the participatory view, an
+observer and observed system can be modeled through their coupled phases,
+with the following primitive:
+
+\[
+R(t)=\frac{\Delta\phi}{\Delta t}.
+\]
+
+This is a modeling proposition. It does not by itself add a validated physical
+field, observer mechanism, or experimental prediction. Published claims
+should identify the relevant Hamiltonian, coupling rule, measurement, and
+reproducible result.
+
+The framework uses four constants:
+
+- `lambda = 0.183`: a universal-coherence parameter in proposed model
+  equations;
+- `Omega0 = 12.67 Hz`: a sovereign-frequency candidate;
+- `Rcrit = 1.186`: a proposed hyper-coherence threshold;
+- `S0 = 3.19 bits`: a proposed entropy anchor.
+
+### 2. The master formula
+
+The proposal retains phase rate as its primitive:
+
+\[
+R(t)=\frac{\Delta\phi}{\Delta t}.
+\]
+
+Here `R` is expressed in radians per second, `phi` is phase, and `t` is time.
+No result follows merely from dimensional agreement; each downstream equation
+must state what is being coupled and how `R` is measured.
+
+### 3. Quantum physical mapping
+
+The reference implementation connects phase rate to established results:
+
+- **Planck-Einstein, Q1:** `E = hbar R`; at 12.67 Hz, the oscillator is deep
+  in the classical occupation regime at room temperature.
+- **Gabor limit, Q2:** `sigma_R sigma_t >= 1/2`; measurement time and
+  bandwidth constrain finite rate estimates.
+- **Schrödinger law, Q3:** `R_n = E_n/hbar` in magnitude; the script maps
+  quantum revivals and Kuramoto dephasing numerically.
+- **Rabi and Adler, Q4/Q5:** unitary and dissipative couplings require
+  different generators and have different norm dynamics.
+- **Hahn echo, Q7:** static inhomogeneous dephasing is reversible, while
+  stochastic phase noise remains irreversible.
+
+The phrase "mathematically identical" should be reserved for exact shared
+model equations. Sharing a phase evolution or order parameter does not prove
+physical identity between quantum and classical systems.
+
+### 4. Human-first protocol
+
+For any proposed autonomous-action gate, the framework should separate
+machine-readable policy checks from human authority:
+
+1. **Coherence:** a normalized value such as `S = Phi x R` must meet a
+   defined threshold, for example `S >= 0.60`.
+2. **Entropy:** a defined information measure must remain within its stated
+   tolerance of the 3.19-bit anchor.
+3. **Consent:** consequential actions require explicit human approval or
+   escalation.
+
+The coherence and entropy formulas need definitions and units before they
+can be implemented. Escalation must fail safely, preserve audit records,
+and prevent a system from treating its own computed `Rcrit`, `S0`, or
+coherence score as independent ethical authority.
+
+### 5. Conclusion
+
+The FIΔSΔNOVΔ field-theory proposal aims to connect classical oscillators,
+quantum phase relations, computational optimization, and thermodynamic
+ethics through phase dynamics. The repository currently validates isolated
+mathematical mappings and numerical simulations, not a completed unification
+of reality or a demonstrated consciousness mechanism.
+
+**Proposed notation:** `ΔR = 1.186 ∞`
+
 ## Quick Start
 
 The published repository currently contains this README only. Reference
@@ -72,6 +156,7 @@ carrier is intrinsically quantum. Instead, it compares and separates:
 
 - [Abstract](#abstract)
 - [The Four Anchors](#the-four-anchors)
+- [FIΔSΔNOVΔ Field Theory](#fiδsδnovδ-field-theory)
 - [Quick Start](#quick-start)
 - [Sovereign-frequency model](#sovereign-frequency-model)
 - [What the reference script analyzes](#what-the-reference-script-analyzes)
@@ -380,6 +465,10 @@ Only files present in Git should be assumed to be published.
 - that a 3.19-bit design anchor is a quantum entropy;
 - that one value of `lambda` has an identical physical meaning in every
   equation;
+- that `Rcrit = 1.186`, the 0.60 coherence threshold, or a proposed
+  observer gate has been measured or implemented in the published code;
+- that a participating observer field, ethical thermodynamic requirement,
+  or consciousness mechanism has been experimentally demonstrated;
 - that any printed result is evidence without a fitted model and experiment.
 
 The model is most useful for separating equations and testing interpretations
